@@ -45,7 +45,16 @@
       "artist": "Bajzel",
       "description": "Jeden z naszych domowych muzycznych wieczorów. Tu dodamy datę, zdjęcia i historię koncertu.",
       "poster": "/assets/bajzel.jpg",
-      "published": true
+      "published": true,
+      "photos": []
+    },
+    {
+      "photos": [],
+      "published": true,
+      "artist": "PUMA",
+      "date": "2026-12-20",
+      "description": "Zapraszamy na trzeci koncert z cyklu \"Muzyka na poddaszu\". Tym razem będzie energetycznie, garażowo i kolorowo. Trochę muzycznego nieokrzesania, spontaniczności, transu i cudownej nieprzewidywalności, za którą tak bardzo kochamy muzykę na żywo. Naszymi gośćmi będzie PUMA – trio, które tworzą muzycy doskonale znani i odnajdujący się w przestrzeniach muzycznej wolności, improwizacji i psychodelii:\n\nMaciej Łabudzki – perkusja, instrumenty perkusyjne. Muzyk związany z wieloma projektami improwizowanymi oraz zespołami Oranżada i Tekla Goldman.\n\nMichał Krysztofiak – gitara, śpiew. Współtwórca Oranżady, występujący ostatnio również ze swoim solowym projektem Pol Wanda.\n\nJanek Dobrucki – gitara basowa. Muzyk zespołu Tekla Goldman.\n\nI jak zwykle - nie będzie to koncert w klubowym rozumieniu tego słowa - tylko spotkanie w naszym domu, pośród książek, winyli, rozmaitych dziwactw i przedmiotów z historią, w towarzystwie Yoko i Pixie oraz ludzi, których łączy miłość do muzyki.\n\nNie mamy profesjonalnej sceny. Nie mamy backstage'u ani garderoby dla artystów. Mamy poddasze, otwarte drzwi, trochę miejsca na dywanie i ogromną potrzebę bycia razem.\n\nI choć do świąt pozostanie zaledwie kilka dni, zamiast dźwięku dzwoneczków i szelestu papieru do pakowania prezentów podkręcimy temperaturę - proponujemy przesterowane gitary, pulsujący bas i perkusyjne szaleństwo.\n\nNiech na chwilę zima stanie się psychodelicznym latem!",
+      "poster": "/assets/puma-2026.webp"
     }
   ]
 }
