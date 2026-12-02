@@ -76,7 +76,7 @@ content:
             type: text
           - name: poster
             label: Zdjęcie lub plakat główny
-            type: image
+            type: string
           - name: photos
             label: Galeria fotografii
             type: image
